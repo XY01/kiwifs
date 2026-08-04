@@ -19,4 +19,4 @@ strategy = "git"
 type = "none"
 
 [backup]
-remote = "https://github.com/XY01/kiwifs.git"
+remote = "git@github.com:XY01/kiwifs.git"
