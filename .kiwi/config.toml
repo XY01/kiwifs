@@ -20,3 +20,21 @@ type = "none"
 
 [backup]
 remote = "git@github.com:XY01/kiwifs.git"
+
+# Spaces inherit this config (spaces.SubConfig copies the primary), so vector
+# search must be enabled here, not only in each space's own config.toml.
+[search.vector]
+enabled = true
+worker_count = 4
+
+[search.vector.embedder]
+provider = "ollama"
+model = "all-minilm-ctx"
+timeout = "180s"
+
+[search.vector.chunk]
+size = 800
+overlap = 80
+
+[search.vector.store]
+provider = "sqlite-vec"
