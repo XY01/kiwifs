@@ -29,7 +29,7 @@ worker_count = 4
 
 [search.vector.embedder]
 provider = "ollama"
-model = "all-minilm-ctx"
+model = "bge-m3"
 timeout = "180s"
 
 [search.vector.chunk]
