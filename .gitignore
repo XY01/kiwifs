@@ -1,2 +1,4 @@
 # KiwiFS — rebuildable state (SQLite indexes, WAL, vector cache)
 .kiwi/state/
+.kiwi/backup.log
+.kiwi/server.lock
